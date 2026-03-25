@@ -1,0 +1,37 @@
+{
+  "name": "resumepromobile",
+  "version": "1.0.0",
+  "main": "index.ts",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web"
+  },
+  "dependencies": {
+    "@expo/vector-icons": "^15.1.1",
+    "@react-native-async-storage/async-storage": "^2.2.0",
+    "@react-navigation/native": "^7.2.0",
+    "@react-navigation/stack": "^7.8.7",
+    "expo": "~55.0.8",
+    "expo-file-system": "^55.0.11",
+    "expo-font": "^55.0.4",
+    "expo-linear-gradient": "^55.0.9",
+    "expo-sharing": "^55.0.14",
+    "expo-status-bar": "~55.0.4",
+    "groq-sdk": "^1.1.1",
+    "openai": "^6.32.0",
+    "react": "19.2.0",
+    "react-native": "0.83.2",
+    "react-native-markdown-display": "^7.0.2",
+    "react-native-pdf": "^7.0.4",
+    "react-native-safe-area-context": "^5.6.2",
+    "react-native-screens": "^4.23.0",
+    "react-native-vector-icons": "^10.3.0"
+  },
+  "devDependencies": {
+    "@types/react": "~19.2.2",
+    "typescript": "~5.9.2"
+  },
+  "private": true
+}
